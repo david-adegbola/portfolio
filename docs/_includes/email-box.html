@@ -1,15 +1,16 @@
 {%- comment -%}
   The site's one contact form (footer). No third-party service: Send opens the visitor's own mail app
   with the message filled in (mailto:). If no mail app opens, site.js shows the address and a Gmail link
-  in the status line. Without JavaScript the form still opens a mailto: link.
+  in the status line. The form has no mailto: action on purpose: browsers mark a page with a
+  non-HTTPS form target as "not fully secure". Without JavaScript, the email icon below is the way in.
+  The field has no name, so a submit without JavaScript never puts the message in the address bar.
 {%- endcomment -%}
 {%- assign p = site.data.person -%}
 {%- assign fid = include.id | default: 'main' -%}
-<form class="email-box" action="mailto:{{ p.email }}" method="get" data-email="{{ p.email }}">
+<form class="email-box" data-email="{{ p.email }}" data-subject="Hello from your website">
   <label class="email-box-label" for="{{ fid }}-msg">Message</label>
   <div class="email-box-row">
-    <input id="{{ fid }}-msg" name="body" type="text" autocomplete="off" required>
-    <input type="hidden" name="subject" value="Hello from your website">
+    <input id="{{ fid }}-msg" type="text" autocomplete="off" required>
     <button type="submit">Send</button>
   </div>
   <p class="email-box-status muted" role="status"></p>

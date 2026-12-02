@@ -5,8 +5,8 @@
 (function () {
   document.querySelectorAll("form.email-box").forEach(function (form) {
     var to = form.getAttribute("data-email");
-    var field = form.querySelector('input[name="body"]');
-    var subject = form.querySelector('input[name="subject"]').value;
+    var field = form.querySelector('input[type="text"]');
+    var subject = form.getAttribute("data-subject");
     var status = form.querySelector(".email-box-status");
 
     function link(href, text, newTab) {
