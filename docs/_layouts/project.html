@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{%- comment -%} Project page: facts on the left, the write-up (the Markdown body) on the right. {%- endcomment -%}
+{%- assign area = site.data.areas | where: "id", page.area | first -%}
+
+{%- comment -%} Page order = areas order, then `order` inside each area. Used for the Next link. {%- endcomment -%}
+{%- assign ordered = "" | split: "" -%}
+{%- for a in site.data.areas -%}
+  {%- assign in_area = site.projects | where: "area", a.id | sort: "order" -%}
+  {%- for p in in_area -%}{%- assign ordered = ordered | push: p -%}{%- endfor -%}
+{%- endfor -%}
+{%- assign next = nil -%}
+{%- for p in ordered -%}
+  {%- if p.url == page.url -%}
+    {%- assign i = forloop.index -%}
+    {%- if i < ordered.size -%}{%- assign next = ordered[i] -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<a class="back" href="{{ '/projects/' | relative_url }}"><span aria-hidden="true">←</span> All projects</a>
+<h1 class="page-title">{{ page.title }}</h1>
+
+<div class="split">
+  <dl class="facts">
+    <dt>Status</dt><dd>{{ page.status }}</dd>
+    {%- if area %}
+    {%- assign group_page = site.pages | where: "area", area.id | first %}
+    <dt>Area</dt><dd>{% if group_page %}<a href="{{ group_page.url | relative_url }}">{{ area.name }}</a>{% else %}{{ area.name }}{% endif %}</dd>
+    {%- endif %}
+    {%- if page.when %}<dt>When</dt><dd>{{ page.when }}</dd>{% endif %}
+    {%- if page.kind %}<dt>Type</dt><dd>{{ page.kind }}</dd>{% endif %}
+    {%- if page.tools %}<dt>Tools</dt><dd>{{ page.tools }}</dd>{% endif %}
+  </dl>
+  <article class="prose">
+    {{ content }}
+    {%- if page.links %}
+    <h2>Links</h2>
+    <ul class="plain">
+      {%- for l in page.links %}
+      {%- assign is_external = l.url | slice: 0, 4 %}
+      <li>{% if is_external == 'http' %}<a href="{{ l.url }}" target="_blank" rel="noopener noreferrer">{{ l.label }}<span class="visually-hidden"> (opens in a new tab)</span></a>{% else %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+    {%- if next %}
+    <p class="next"><a href="{{ next.url | relative_url }}">Next: {{ next.title }} <span aria-hidden="true">→</span></a></p>
+    {%- endif %}
+  </article>
+</div>

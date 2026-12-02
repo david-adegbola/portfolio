@@ -1,0 +1,16 @@
+---
+title: Thoughts
+nav: thoughts
+permalink: /thoughts/
+---
+<h1 class="page-title">Thoughts</h1>
+
+<div class="measure">
+  {%- for t in site.posts %}
+    {%- assign t_url = t.url | relative_url %}
+    {%- assign t_date = t.date | date: "%b %Y" %}
+    {% include list-item.html title=t.title url=t_url desc=t.summary meta=t_date %}
+  {%- else %}
+  <p>Nothing published yet.</p>
+  {%- endfor %}
+</div>

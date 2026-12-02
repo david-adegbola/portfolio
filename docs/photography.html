@@ -1,0 +1,14 @@
+---
+title: Photography
+nav: photography
+permalink: /photography/
+---
+<h1 class="page-title">Photography</h1>
+
+{%- assign first = site.data.photos | first %}
+<img class="photo photo--wide" src="{{ '/assets/photos/' | append: first.file | relative_url }}" alt="{{ first.alt }}" width="{{ first.width }}" height="{{ first.height }}" fetchpriority="high">
+<div class="photos">
+  {%- for ph in site.data.photos offset: 1 %}
+  <img class="photo" src="{{ '/assets/photos/' | append: ph.file | relative_url }}" alt="{{ ph.alt }}" width="{{ ph.width }}" height="{{ ph.height }}" loading="lazy" decoding="async">
+  {%- endfor %}
+</div>

@@ -1,4 +1,22 @@
-node_modules
-dist
+# Jekyll build output and caches
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+docs/Gemfile.lock
+
+# System
 .DS_Store
 *.local
+
+# Photo originals never go in the repo (they carry GPS). Keep them in ~/Pictures/portfolio-originals/.
+*.DNG
+*.dng
+
+# Private working notes: kept on this computer, not on GitHub
+AGENTS.md
+CLAUDE.md
+DESIGN.md
+PORTFOLIO_BRIEF.md
+TODO-DAVID.md
+anti_slop.md

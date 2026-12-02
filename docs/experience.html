@@ -1,0 +1,65 @@
+---
+title: Experience
+nav: experience
+permalink: /experience/
+---
+{%- comment -%}
+  Three columns on desktop: section label | date | details. Hands-on IT lines sit in the details column.
+  Below 768px: one column, the date on its own line above each title.
+{%- endcomment -%}
+{%- assign e = site.data.experience -%}
+<h1 class="page-title">Experience</h1>
+
+<div class="xp">
+  <section class="xp-section" aria-labelledby="h-work">
+    <h2 id="h-work" class="xp-label">Work</h2>
+    <div class="xp-entries">
+      {%- for r in e.work %}
+      <div class="xp-entry">
+        <p class="xp-when muted">{{ r.when }}</p>
+        <div class="xp-details"><p class="strong">{{ r.title }}</p><p class="muted">{{ r.place }}</p><p>{{ r.note }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="xp-section" aria-labelledby="h-education">
+    <h2 id="h-education" class="xp-label">Education</h2>
+    <div class="xp-entries">
+      {%- for r in e.education %}
+      <div class="xp-entry">
+        <p class="xp-when muted">{{ r.when }}</p>
+        <div class="xp-details"><p class="strong">{{ r.title }}</p><p class="muted">{{ r.place }}</p><p>{{ r.note }}</p></div>
+      </div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="xp-section" aria-labelledby="h-it">
+    <h2 id="h-it" class="xp-label">Hands-on IT</h2>
+    <div class="xp-entries">
+      <div class="xp-entry">
+        <span class="xp-when" aria-hidden="true"></span>
+        <ul class="xp-details xp-lines">
+          {%- for i in e.it %}
+          <li>{{ i }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="xp-section" aria-labelledby="h-ai">
+    <h2 id="h-ai" class="xp-label">Working with AI</h2>
+    <div class="xp-entries">
+      <div class="xp-entry">
+        <span class="xp-when" aria-hidden="true"></span>
+        <ul class="xp-details xp-lines">
+          {%- for i in e.ai %}
+          <li>{{ i }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>

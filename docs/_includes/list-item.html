@@ -1,0 +1,18 @@
+{%- comment -%}
+  include.title, include.url, include.desc, include.meta
+  include.fixed = true: same-height item for grids (one-line title, description held to 2 lines, meta on its own line).
+{%- endcomment -%}
+<div class="item{% if include.fixed %} item--fixed{% endif %}">
+  {%- if include.url %}
+  <a class="item-title" href="{{ include.url }}">{{ include.title }}</a>
+  {%- else %}
+  <span class="item-title">{{ include.title }}</span>
+  {%- endif %}
+  {%- if include.fixed %}
+  <p class="item-desc">{{ include.desc }}</p>
+  {%- if include.meta and include.meta != '' %}<p class="item-meta muted">{{ include.meta }}</p>{% endif %}
+  {%- else %}
+  {%- assign last_char = include.desc | strip | slice: -1 %}
+  <p>{{ include.desc | strip }}{% if last_char != '' %}{% unless last_char == '.' or last_char == '?' or last_char == '!' %}.{% endunless %}{% endif %}{% if include.meta and include.meta != '' %} <span class="muted nowrap">{{ include.meta }}</span>{% endif %}</p>
+  {%- endif %}
+</div>
