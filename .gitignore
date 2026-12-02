@@ -20,3 +20,10 @@ DESIGN.md
 PORTFOLIO_BRIEF.md
 TODO-DAVID.md
 anti_slop.md
+
+# Private Now page and plan: visible only in the local preview (http://127.0.0.1:4010/now/), never published
+docs/now.html
+docs/_data/now.yml
+docs/_includes/now-status.html
+docs/_includes/now-links.html
+Forest Data Projects*.html
