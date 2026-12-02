@@ -180,6 +180,22 @@ ul.plain li { padding-bottom: 8px; }
   .xp-entry { grid-template-columns: 140px minmax(0, 600px); column-gap: 24px; }
   .xp-entry > .xp-when:empty { display: block; }
 }
+/* Now page: the current project on its own, then the Experience layout (.xp) for milestone, plan and done.
+   Sizes: title (--text-xl), project name (--text-lg), labels 20px, body 16px. */
+.now-current { max-width: 600px; margin-bottom: 96px; }
+.now-project + .now-project { margin-top: 48px; }
+.now-title { font-size: var(--text-lg); font-weight: 400; line-height: var(--leading-tight); margin: 8px 0 10px; }
+.now-updated { margin-top: 32px; }
+/* In progress: spruce text and the site's dot. The word is always there, so colour is never the only signal. */
+.now-status--active { color: var(--color-accent); }
+.now-status .dot { margin-right: 8px; vertical-align: 0.05em; }
+.now-years { display: grid; gap: 56px; }
+.now-year-title { font-size: var(--text-base); font-weight: 700; margin-bottom: 20px; }
+.now-year-title .muted { font-weight: 400; margin-left: 4px; }
+.now-list { list-style: none; padding: 0; gap: 24px; }
+.now-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+.now-links a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 3px; }
+
 .skills { display: grid; gap: 28px; }
 .skills ul.plain li { padding-bottom: 6px; }
 

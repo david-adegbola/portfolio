@@ -1,9 +1,13 @@
 {%- comment -%}
   The main page links. Thoughts appears only once there is at least one post in _posts/.
+  Now appears only where _data/now.yml exists: in David's local preview, never on GitHub (the file is gitignored).
   include.current: the nav key of the page being shown.
 {%- endcomment -%}
 <a href="{{ '/about/' | relative_url }}"{% if include.current == 'about' %} aria-current="page"{% endif %}>About</a>
 <a href="{{ '/projects/' | relative_url }}"{% if include.current == 'projects' %} aria-current="page"{% endif %}>Projects</a>
+{%- if site.data.now %}
+<a href="{{ '/now/' | relative_url }}"{% if include.current == 'now' %} aria-current="page"{% endif %}>Now</a>
+{%- endif %}
 <a href="{{ '/experience/' | relative_url }}"{% if include.current == 'experience' %} aria-current="page"{% endif %}>Experience</a>
 {%- if site.posts.size > 0 %}
 <a href="{{ '/thoughts/' | relative_url }}"{% if include.current == 'thoughts' %} aria-current="page"{% endif %}>Thoughts</a>
