@@ -3,7 +3,7 @@
 GitHub Pages builds this folder by itself (Settings → Pages → Deploy from a branch → `main`, folder `/docs`).
 There is no build step to maintain: edit a file, push, and the site updates in a minute or two.
 
-Live at `https://david-adegbola.github.io/portfolio/`.
+Live at `https://dmadegbola.me/`.
 
 ## Where things are
 

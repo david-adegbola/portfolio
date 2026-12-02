@@ -3,8 +3,8 @@
 
 title: David Adegbola
 description: "Forestry student building forest tech: hardware and software now, GIS, remote sensing and machine learning next."
-url: https://david-adegbola.github.io
-baseurl: /portfolio
+url: https://dmadegbola.me
+baseurl: ""  # site is at the root of dmadegbola.me (custom domain, see CNAME)
 lang: en
 
 markdown: kramdown

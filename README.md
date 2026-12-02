@@ -1,6 +1,6 @@
 # David Adegbola, portfolio
 
-Live at <https://david-adegbola.github.io/portfolio/>.
+Live at <https://dmadegbola.me/>.
 
 A static site in plain HTML, CSS and Markdown, built by Jekyll. Everything is in [`docs/`](docs/): GitHub Pages builds that folder by itself (Settings → Pages → Deploy from a branch → `main`, `/docs`), so there is no build workflow to maintain.
 
@@ -17,4 +17,4 @@ docker run --rm --cap-drop ALL --security-opt no-new-privileges \
          bundle exec jekyll serve --source /src --destination /tmp/site --host 0.0.0.0 --watch --force_polling'
 ```
 
-Then open <http://127.0.0.1:4010/portfolio/>.
+Then open <http://127.0.0.1:4010/>.
