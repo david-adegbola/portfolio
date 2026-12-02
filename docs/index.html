@@ -1,0 +1,42 @@
+---
+home: true
+---
+{%- assign p = site.data.person -%}
+{%- assign e = site.data.experience -%}
+{%- assign exp_url = '/experience/' | relative_url -%}
+<h1 class="hello">Hello, I’m {{ p.first_name }}.</h1>
+
+<div class="cols">
+  <section aria-labelledby="h-about">
+    <h2 id="h-about" class="col-title">About</h2>
+    <div class="flow">
+      <p>{{ p.home_about }}</p>
+    </div>
+    <div class="row-between">
+      {% include social.html label="Profiles" %}
+      <a class="more" href="{{ '/about/' | relative_url }}">More about me <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-projects">
+    <h2 id="h-projects" class="col-title">Projects</h2>
+    {%- assign home_projects = site.projects | where_exp: "x", "x.home_order" | sort: "home_order" -%}
+    {%- for x in home_projects %}
+      {%- assign x_url = x.url | relative_url %}
+      {% include list-item.html title=x.title url=x_url desc=x.short meta=x.status %}
+    {%- endfor %}
+    <a class="more" href="{{ '/projects/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
+  </section>
+
+  <section aria-labelledby="h-experience">
+    <h2 id="h-experience" class="col-title">Experience</h2>
+    {%- assign uef = e.education[0] %}
+    {% include list-item.html title=uef.short url=exp_url desc=uef.place meta=uef.when %}
+    {%- for w in e.work %}
+      {% include list-item.html title=w.title url=exp_url desc=w.place meta=w.when %}
+    {%- endfor %}
+    {%- assign vamk = e.education[1] %}
+    {% include list-item.html title=vamk.short url=exp_url desc=vamk.place_short meta=vamk.when %}
+    <a class="more" href="{{ exp_url }}">All experience <span aria-hidden="true">→</span></a>
+  </section>
+</div>

@@ -1,0 +1,42 @@
+---
+title: Projects
+nav: projects
+permalink: /projects/
+---
+<h1 class="page-title">Projects</h1>
+
+<div class="grid-2">
+{%- for a in site.data.areas %}
+  {%- assign in_area = site.projects | where: "area", a.id | sort: "order" %}
+  {%- if in_area.size > 0 %}
+  {%- assign group_page = site.pages | where: "area", a.id | first %}
+  <section aria-labelledby="area-{{ a.id }}">
+    <div class="group-head">
+      <h2 id="area-{{ a.id }}" class="col-title">{{ a.name }}</h2>
+      {%- if in_area.size > 2 and group_page %}
+      <a class="more" href="{{ group_page.url | relative_url }}">All {{ in_area.size }} <span class="visually-hidden">{{ a.name | downcase }} projects</span><span aria-hidden="true">→</span></a>
+      {%- endif %}
+    </div>
+    {%- for x in in_area limit: 2 %}
+      {%- assign x_url = x.url | relative_url %}
+      {%- if x.list_meta %}{% assign x_meta = x.status | append: ". " | append: x.list_meta %}{% else %}{% assign x_meta = x.status %}{% endif %}
+      {%- assign x_desc = x.short | default: x.summary %}
+      {% include list-item.html title=x.title url=x_url desc=x_desc meta=x_meta fixed=true %}
+    {%- endfor %}
+  </section>
+  {%- endif %}
+{%- endfor %}
+
+{%- if site.data.outside.size > 0 %}
+  <section class="span-2" aria-labelledby="area-outside">
+    <div class="group-head"><h2 id="area-outside" class="col-title">Outside work</h2></div>
+    <div class="grid-2 grid-2--tight">
+      {%- for o in site.data.outside %}
+      <p><strong>{{ o.name }}.</strong> {{ o.text }}</p>
+      {%- endfor %}
+    </div>
+  </section>
+{%- endif %}
+
+  <p class="span-2 muted measure">For my own software I use an AI coding agent (Claude Code): I write the spec and check the result.</p>
+</div>

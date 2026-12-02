@@ -1,0 +1,16 @@
+---
+layout: default
+nav: projects
+---
+{%- comment -%} One project group with all of its projects. Pages: projects/<area id>.html {%- endcomment -%}
+{%- assign area = site.data.areas | where: "id", page.area | first -%}
+{%- assign in_area = site.projects | where: "area", page.area | sort: "order" -%}
+<a class="back" href="{{ '/projects/' | relative_url }}"><span aria-hidden="true">←</span> All projects</a>
+<h1 class="page-title">{{ area.name }}</h1>
+<div class="grid-2 grid-2--items">
+  {%- for x in in_area %}
+    {%- assign x_url = x.url | relative_url %}
+    {%- if x.list_meta %}{% assign x_meta = x.status | append: ". " | append: x.list_meta %}{% else %}{% assign x_meta = x.status %}{% endif %}
+    {% include list-item.html title=x.title url=x_url desc=x.summary meta=x_meta fixed=true %}
+  {%- endfor %}
+</div>

@@ -1,0 +1,4 @@
+# Only for previewing locally in a container. GitHub Pages ignores this file and uses its own Jekyll.
+source "https://rubygems.org"
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"

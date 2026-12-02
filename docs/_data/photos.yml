@@ -1,0 +1,34 @@
+# Photography page, in order. Files live in assets/photos/ as WebP with ALL metadata stripped
+# (no EXIF, no GPS). The first photo is shown full width.
+- file: lake-view-from-hill.webp
+  alt: A lake with forested islands seen from a high hill, autumn colours in the trees
+  width: 1800
+  height: 1013
+- file: fog-sun-walkers.webp
+  alt: Two people walking through a foggy forest towards a low sun
+  width: 1350
+  height: 1800
+- file: lakeside-industry-dusk.webp
+  alt: Factory chimneys and buildings across a still lake at dusk
+  width: 1800
+  height: 1125
+- file: cable-bridge.webp
+  alt: A cable-stayed bridge pylon against a blue sky
+  width: 1157
+  height: 1800
+- file: fog-forest-1.webp
+  alt: Thin trees standing in thick fog over a felled area
+  width: 1350
+  height: 1800
+- file: brick-wall-street.webp
+  alt: A long red-brick wall beside a street under green leaves
+  width: 1440
+  height: 1800
+- file: campus-sunset.webp
+  alt: An orange sunset sky over a campus building and a parked car
+  width: 1350
+  height: 1800
+- file: fog-forest-2.webp
+  alt: Young pines and dead trunks in grey fog
+  width: 1013
+  height: 1800

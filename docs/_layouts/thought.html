@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<div class="reading">
+  <a class="back" href="{{ '/thoughts/' | relative_url }}"><span aria-hidden="true">←</span> All thoughts</a>
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="muted date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+  <article class="prose prose--reading">
+    {{ content }}
+  </article>
+</div>

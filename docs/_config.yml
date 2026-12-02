@@ -1,0 +1,44 @@
+# Jekyll settings. GitHub Pages builds this folder (main branch, /docs) by itself.
+# Content lives in _data/, _projects/ and _posts/. Layout lives in _layouts/ and _includes/.
+
+title: David Adegbola
+description: "Forestry student building forest tech: hardware and software now, GIS, remote sensing and machine learning next."
+url: https://david-adegbola.github.io
+baseurl: /portfolio
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Thoughts are Markdown files in _posts/ named YYYY-MM-DD-title.md
+permalink: /thoughts/:title/
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      nav: projects
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: thought
+      nav: thoughts
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

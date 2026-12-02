@@ -1,0 +1,14 @@
+{%- comment -%}
+  Footer on every page: the hiring question and the email box on one row (stacked on phones),
+  then the name and the social icons. The email box here is the only one on the site.
+{%- endcomment -%}
+<footer class="footer wrap">
+  <div class="footer-top">
+    <p class="footer-question">{{ site.data.person.footer_question }}</p>
+    <div class="footer-box">{% include email-box.html id="footer" %}</div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-name muted"><span class="dot" aria-hidden="true"></span>{{ site.data.person.name }}</p>
+    {% include social.html %}
+  </div>
+</footer>

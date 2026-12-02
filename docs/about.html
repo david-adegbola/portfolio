@@ -1,0 +1,27 @@
+---
+title: About
+nav: about
+permalink: /about/
+---
+<h1 class="page-title">About</h1>
+
+<div class="flow measure intro">
+  <p>I study Sustainable Forest Bioeconomy at the University of Eastern Finland in Joensuu, after IT studies at VAMK. I write Python and C, work in Linux and build on real hardware: my Raspberry Pi temperature logger reads a physical sensor.</p>
+  <p>In 2025 I worked as a fitter on an electrostatic precipitator rebuild at UPM’s Kaukas pulp mill. Watching logs float on Lake Saimaa outside the mill made me want to know where they came from, and that pulled me into forestry. Now I’m learning to build tools that measure forests: remote sensing, GIS and machine learning.</p>
+</div>
+
+<section class="split" aria-labelledby="h-skills">
+  <h2 id="h-skills" class="split-title">Skills</h2>
+  <div class="skills">
+    {%- for g in site.data.skills %}
+    <div>
+      <p class="strong">{{ g.group }}</p>
+      <ul class="plain">
+        {%- for s in g.items %}
+        <li>{{ s.name }}{% if s.note %} <span class="muted">{{ s.note }}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
