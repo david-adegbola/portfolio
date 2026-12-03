@@ -1,16 +1,16 @@
 # Project groups on the Projects page, in grid order (left, right, left, right…).
+# Forest and field work first, then the embedded and software projects (David, 2026-12-03).
 # The page shows at most 2 projects per group; more get an "All N →" link to the group's own page.
-# Keep groups of the same size next to each other (2 and 2, then 1 and 1) so the rows line up.
 # Each id needs a matching page in projects/<id>.html (copy one of the existing ones).
-- id: hardware
-  name: Hardware
-- id: remote-sensing
-  name: Remote sensing
 - id: field-work
   name: Field work
-- id: software
-  name: Software
 - id: gis
   name: GIS
+- id: remote-sensing
+  name: Remote sensing
 - id: ml
   name: Machine learning
+- id: hardware
+  name: Hardware
+- id: software
+  name: Software

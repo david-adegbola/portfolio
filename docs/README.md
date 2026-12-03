@@ -18,6 +18,7 @@ Live at `https://dmadegbola.me/`.
 | A project | one file in `_projects/` |
 | A thought (article) | one file in `_posts/` |
 | Colours, fonts, spacing | `assets/css/site.css` (tokens at the top) |
+| Living background on Home and About | `_includes/art.html` (the scenes are drawn in `assets/js/art.js`) |
 
 ## Add a project
 
@@ -68,4 +69,4 @@ Export as WebP, about 1800 px on the long side, then add an entry to `_data/phot
 
 ## Rules
 
-One typeface (Hanken Grotesk, Regular and Bold), four sizes at most, one neutral and one accent, no dividers, no animation, no em dashes, plain copy, nothing invented.
+One typeface (Hanken Grotesk, Regular and Bold), four sizes at most, one neutral and one accent, no dividers, no animation except the living background, which never sits behind text, no em dashes, plain copy, nothing invented.

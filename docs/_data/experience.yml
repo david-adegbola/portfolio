@@ -1,13 +1,21 @@
 # Facts follow the CV repo (CV-RULES.md). Never add a job, date or result that isn't there.
+# work: newest first. `home: true` also shows the job on the home page. place, note and rating are optional.
 work:
+  - when: Jan 2026–present
+    title: AI Automation Developer
+    place: Own projects
+    note: I build practical tools and automate work with AI coding agents (Claude Code, Codex, Copilot, Antigravity). I write the spec and the rules the agent follows, guide it and check the result.
   - when: Jun–Aug 2026
     title: Founder in Residence
     place: Vaasa Startup Factory
-    note: Interviewed companies about their needs, then built and pitched hetkin.app with a team.
+    note: Researched user needs with interviews and calls, then built and pitched a product with a team.
+    home: true
   - when: Aug–Oct 2025
     title: Fitter, Axioma Servisas UAB
     place: UPM Kaukas pulp mill, Lappeenranta
-    note: "Assembly work on an electrostatic precipitator rebuild, under the mill’s safety rules. Rated excellent by employer."
+    note: Electrostatic precipitator rebuild project. Used angle grinders and lifting equipment. Kept the work site clean, tracked tools and materials, and worked to the mill’s strict safety rules.
+    rating: "Work certificate rating: excellent. “A responsible and conscientious employee, eager to learn and to take responsibility.”"
+    home: true
 
 education:
   - when: 2026–2029 (expected)
@@ -27,15 +35,13 @@ education:
     note: Ordinary National Diploma.
 
 it:
-  - Set up the domain and email routing for hetkin.app with Cloudflare and Resend.
+  - Set up a domain and email routing with Cloudflare and Resend.
   - Connected a fashion store’s TV in Kokkola to a server so it could show ads.
   - Rack-mounted servers and replaced drives, memory and power supplies.
-  - Set up, ran and packed down sound and video for weekly services at Vaasa City Church, and installed a new audio console.
 
-# "Working with AI" (David's own wording, 2026-12-02)
+# "Working with AI" (David's own wording, 2026-12-02; last line matched to CV-RULES.md, 2026-12-03)
 ai:
   - Built this portfolio site with Claude Code, from layout to deployment on GitHub Pages.
-  - Built and shipped hetkin.app with a team, using AI agents for code, research and testing.
   - Wrote reusable instruction sets (Claude skills) for repeat tasks such as CV tailoring and research.
   - Wrote design and writing rules that keep AI output from looking generic, and use them on every project.
-  - Review and edit every AI output myself before it ships.
+  - Guide the agent and check the result before it ships.

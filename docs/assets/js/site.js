@@ -1,4 +1,4 @@
-// The only script on the site. Everything works without it.
+// The site's script (the living background is in art.js). Everything works without it.
 // 1. Email box: open the visitor's mail app with a properly encoded mailto: link, and show the address
 //    and a Gmail link under the box in case no mail app opens (nothing goes to a server).
 // 2. Phone menu: make the page behind it inert while open; close it with Escape or when a link is followed.
