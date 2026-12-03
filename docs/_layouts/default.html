@@ -8,12 +8,10 @@
 <div class="wrap">
 {% include site-header.html %}
 </div>
-{% if page.home or page.nav == "about" %}{% include art.html %}{% endif %}
 <main id="main" class="wrap">
 {{ content }}
 </main>
 {% include footer.html %}
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
-{% if page.home or page.nav == "about" %}<script src="{{ '/assets/js/art.js' | relative_url }}" defer></script>{% endif %}
 </body>
 </html>

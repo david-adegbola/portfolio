@@ -1,7 +1,7 @@
 /* David Adegbola, portfolio. One stylesheet, no build step.
    Rules: one family (Hanken Grotesk, Regular and Bold),
    four sizes at most, one neutral + one accent, no dividers or borders, no motion.
-   The look: quiet and Nordic. Large Regular titles, lots of air, pale cool paper, deep spruce. */
+   The look: quiet and Nordic. Large Regular titles, lots of air, pale cool paper with a subtle grain, deep spruce. */
 
 @font-face {
   font-family: "Hanken Grotesk";
@@ -297,25 +297,10 @@ ul.plain li { padding-bottom: 8px; }
   .footer-bottom { margin-top: 72px; }
 }
 
-/* Subtle grain on every page, behind the text */
+/* Paper: a subtle, still grain on every page, behind the text */
 body::after {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: url("../grain.svg"); opacity: 0.1;
-}
-
-/* Living background on Home and About (art.js). Phones: a strip above the title. 64rem and up: behind the top
-   of the page, only in the space the text leaves empty. Hidden without JavaScript. */
-.art { display: none; }
-@media (scripting: enabled) {
-  .art:not([hidden]) { display: block; }
-}
-.art { position: relative; z-index: -1; height: 180px; overflow: hidden; pointer-events: none; }
-.art canvas { display: block; width: 100%; height: 100%; }
-@media (max-width: 63.99rem) {
-  .art:not([hidden]) ~ main .hello, .art:not([hidden]) ~ main .page-title { margin-top: 24px; }
-}
-@media (min-width: 64rem) {
-  .art { position: absolute; top: 0; left: 0; width: 100%; height: 0; }
+  background: url("../grain.svg"); opacity: 0.12;
 }
 
 /* Windows High Contrast / forced colours: the email fields lose their fill, so give them an outline */
