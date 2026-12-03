@@ -1,28 +1,32 @@
-# Shown on About. `note` is shown muted after the item.
-- group: Hardware and software
-  items:
-    - name: C, C++ and Python
-    - name: Linux
-    - name: Raspberry Pi and sensors
-    - name: Arduino
-      note: in simulation
-- group: GIS and remote sensing
-  items:
-    - name: QGIS
-      note: learning
-    - name: Sentinel-2 imagery
-      note: learning
+# Shown on About. `note` is shown muted after the item. Facts follow the CV repo (CV-RULES.md).
 - group: Field and site
   items:
     - name: Tree measurement and soil sampling
-    - name: Forest-industry site safety
+      note: on UEF field trips
     - name: Angle grinder and lifting equipment
-    - name: 'Occupational safety card (<span lang="fi">työturvallisuuskortti</span>)'
+    - name: Site safety
+- group: Programming and data
+  items:
+    - name: R and Excel
+    - name: Python and C
+      note: basic
+- group: Building tools with AI coding agents
+  items:
+    - name: Claude Code, Codex, Copilot and Antigravity
+    - name: MCP
+      note: Figma, doop, Mobbin
+    - name: GitHub and Docker
+- group: Learning now
+  items:
+    - name: GIS, remote sensing, machine learning
 - group: Languages
   items:
+    - name: Finnish
+      note: basic, actively studying
     - name: English
       note: fluent
     - name: Yoruba
       note: native
-    - name: Finnish
-      note: basic, studying
+- group: Cards
+  items:
+    - name: 'Occupational safety card (<span lang="fi">työturvallisuuskortti</span>)'

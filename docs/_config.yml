@@ -2,7 +2,7 @@
 # Content lives in _data/, _projects/ and _posts/. Layout lives in _layouts/ and _includes/.
 
 title: David Adegbola
-description: "Forestry student building forest tech: hardware and software now, GIS, remote sensing and machine learning next."
+description: "I’m learning to turn satellite and forest data into tools that forest owners and professionals can actually use."
 url: https://dmadegbola.me
 baseurl: ""  # site is at the root of dmadegbola.me (custom domain, see CNAME)
 lang: en

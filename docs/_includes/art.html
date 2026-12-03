@@ -1,0 +1,5 @@
+{%- comment -%}
+  The living background (assets/js/art.js), on Home and About only. Scene numbers are listed at the top of art.js.
+  Several numbers = the scenes take turns (About: one per paragraph).
+{%- endcomment -%}
+<div class="art" data-scene="{% if page.home %}1{% else %}0,1,2{% endif %}" aria-hidden="true"></div>

@@ -10,6 +10,7 @@ home: true
   <section aria-labelledby="h-about">
     <h2 id="h-about" class="col-title">About</h2>
     <div class="flow">
+      <p>{{ p.headline }}</p>
       <p>{{ p.home_about }}</p>
     </div>
     <div class="row-between">
@@ -32,7 +33,8 @@ home: true
     <h2 id="h-experience" class="col-title">Experience</h2>
     {%- assign uef = e.education[0] %}
     {% include list-item.html title=uef.short url=exp_url desc=uef.place meta=uef.when %}
-    {%- for w in e.work %}
+    {%- assign home_work = e.work | where: "home", true %}
+    {%- for w in home_work %}
       {% include list-item.html title=w.title url=exp_url desc=w.place meta=w.when %}
     {%- endfor %}
     {%- assign vamk = e.education[1] %}

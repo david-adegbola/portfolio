@@ -4,12 +4,12 @@ area: hardware
 status: Complete
 order: 1
 home_order: 3
-summary: Reads a physical sensor from C on Linux and logs every reading with a timestamp. Built and run on a desk; the planned field sensor node takes it outdoors.
-short: Reads a physical sensor from C on Linux and logs every reading with a timestamp.
+summary: A VAMK course project, built with help from an AI coding agent. A C program on a Raspberry Pi reads a temperature sensor every two seconds and logs it to CSV.
+short: VAMK course project, built with help from an AI coding agent. Logs a temperature sensor to CSV.
 list_meta: C, Linux, Raspberry Pi
-kind: Study project, IT studies at VAMK, built with help from an AI coding agent
-tools: C, Linux, Raspberry Pi 3, DS18B20
-when: "2025"
+kind: Course project, IT studies at VAMK, built with help from an AI coding agent
+tools: C, Linux, Raspberry Pi 3, DS18B20, AI coding agent
+when: Nov 2025
 links:
   - label: Code on GitHub
     url: https://github.com/david-adegbola/temp-sensor
@@ -19,7 +19,7 @@ links:
 
 ## Problem
 
-Read a physical temperature sensor from a C program and keep a timestamped log of it.
+A course project in my IT studies at VAMK: read a physical temperature sensor from a C program and keep a timestamped log of it. I built it with help from an AI coding agent.
 
 ## Data
 

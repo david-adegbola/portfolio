@@ -1,11 +1,11 @@
 name: David Adegbola
 first_name: David
-headline: "Forestry student building forest tech: hardware and software now, GIS, remote sensing and machine learning next."
-short_bio: "I study Sustainable Forest Bioeconomy at UEF in Joensuu, after IT studies at VAMK. I write Python and C, work in Linux and build on real hardware."
-# Home page About text (David, 2026-12-02)
-home_about: "Forestry student with an IT background. I write software and work with sensors now, and I’m learning GIS, remote sensing and machine learning to measure forests."
-# Footer question on every page. Add "GIS," once a GIS project is complete.
-footer_question: Hiring a forestry trainee, research assistant or IT help?
+# The positioning line (David, 2026-12-03). Opens the Home and About texts.
+headline: "I’m learning to turn satellite and forest data into tools that forest owners and professionals can actually use."
+# Home page About text, after the positioning line
+home_about: "Sustainable Forest Bioeconomy student at UEF in Joensuu, with an IT background. I’m learning GIS, remote sensing and machine learning for forest measurement."
+# Footer question on every page
+footer_question: Hiring a forestry trainee, field worker or research assistant?
 email: adavidadegbola@gmail.com
 github: https://github.com/david-adegbola
 linkedin: https://www.linkedin.com/in/david-adegbola

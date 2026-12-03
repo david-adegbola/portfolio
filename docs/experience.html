@@ -17,7 +17,7 @@ permalink: /experience/
       {%- for r in e.work %}
       <div class="xp-entry">
         <p class="xp-when muted">{{ r.when }}</p>
-        <div class="xp-details"><p class="strong">{{ r.title }}</p><p class="muted">{{ r.place }}</p><p>{{ r.note }}</p></div>
+        <div class="xp-details"><p class="strong">{{ r.title }}</p>{% if r.place %}<p class="muted">{{ r.place }}</p>{% endif %}{% if r.note %}<p>{{ r.note }}</p>{% endif %}{% if r.rating %}<p>{{ r.rating }}</p>{% endif %}</div>
       </div>
       {%- endfor %}
     </div>
